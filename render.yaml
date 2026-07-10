@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tekweld-ecommerce-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start:http
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20.11.1

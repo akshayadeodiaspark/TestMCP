@@ -1,0 +1,32 @@
+{
+  "name": "tekweld-ecommerce-mcp",
+  "version": "1.0.0",
+  "description": "MCP server wrapping the Tekweld ecommerce test API (starting with the mega menu endpoint)",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "tekweld-ecommerce-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "start": "node build/index.js",
+    "start:http": "node build/http.js",
+    "dev": "tsc --watch"
+  },
+  "files": [
+    "build"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "express": "^5.2.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.14.9",
+    "typescript": "^5.5.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
